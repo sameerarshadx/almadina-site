@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Almadina Supermarket — Halal Supermarket &amp; Butcher, Parnell Street, Limerick</title>
+<meta name="description" content="Almadina Supermarket, 63 Parnell Street, Limerick. Halal butcher, fresh fruit and veg, Arabic bread, dates, sweets and groceries from the Middle East, Africa, Asia and Brazil. Open 8am to 8pm, 7 days.">
+<link rel="icon" href="media/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0E3B24; --green2:#134A2E; --deep:#08190F; --ink:#06110A;
+  --cream:#F4EDDC; --cream2:#EAE0C8; --gold:#C9A44C; --gold2:#E9CF86; --gold3:#8E6E26;
+  --serif:'Fraunces', Georgia, serif; --sans:'DM Sans', system-ui, sans-serif; --ar:'Reem Kufi', serif;
+  --goldgrad:linear-gradient(100deg,#8E6E26 0%,#E9CF86 28%,#C9A44C 50%,#F6E3A8 68%,#9C7A2C 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-font-smoothing:antialiased}
+html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto}
+body{background:var(--deep);color:var(--cream);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+em{font-style:italic}
+.gold{background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{width:min(1240px,90vw);margin:0 auto}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.02}
+h2{font-size:clamp(42px,6vw,88px)}
+h2 em,h1 em{font-weight:300}
+.ar{font-family:var(--ar);direction:rtl}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .3s,background .3s,color .3s}
+.btn-gold{background:var(--goldgrad);color:#1A1405;background-size:160% 100%;background-position:0 0}
+.btn-gold:hover{background-position:100% 0;transform:translateY(-2px)}
+.btn-line{border:1px solid rgba(233,207,134,.45);color:var(--cream)}
+.btn-line:hover{background:rgba(233,207,134,.1)}
+.btn svg{width:17px;height:17px}
+
+/* star pattern */
+.pattern{position:absolute;inset:0;pointer-events:none;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23E9CF86' stroke-width='1.2'%3E%3Cpath d='M60 18 72 48 102 60 72 72 60 102 48 72 18 60 48 48Z'/%3E%3Cpath d='M30.3 30.3 60 42.6 89.7 30.3 77.4 60 89.7 89.7 60 77.4 30.3 89.7 42.6 60Z'/%3E%3Ccircle cx='60' cy='60' r='9'/%3E%3Cpath d='M0 0 18 18M120 0 102 18M0 120 18 102M120 120 102 102'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:120px 120px;mask-image:radial-gradient(ellipse at 70% 40%,#000 0%,transparent 75%)}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding:18px 0;transition:background .4s,padding .4s,backdrop-filter .4s}
+header.scrolled{background:rgba(8,25,15,.82);backdrop-filter:blur(14px);padding:10px 0;border-bottom:1px solid rgba(233,207,134,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:46px;height:46px;border-radius:50%;border:1px solid rgba(233,207,134,.5)}
+.brand b{font-family:var(--serif);font-size:23px;font-weight:500;letter-spacing:.01em}
+.brand small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin-top:-2px}
+.links{display:flex;gap:30px;font-size:14px}
+.links a{opacity:.8;transition:opacity .2s}.links a:hover{opacity:1;color:var(--gold2)}
+.nav-r{display:flex;align-items:center;gap:14px}
+.status{display:flex;align-items:center;gap:8px;font-size:13px;padding:8px 14px;border-radius:999px;border:1px solid rgba(244,237,220,.18)}
+.status i{width:8px;height:8px;border-radius:50%;background:#5BD38A;box-shadow:0 0 0 0 rgba(91,211,138,.6);animation:pulse 2s infinite}
+.status.closed i{background:#E0A04B;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(91,211,138,0)}100%{box-shadow:0 0 0 0 rgba(91,211,138,0)}}
+.nav .btn{padding:11px 20px;font-size:14px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:radial-gradient(ellipse at 75% 30%,#1A5A37 0%,var(--green) 40%,var(--deep) 100%);overflow:hidden;display:flex;align-items:center;padding:120px 0 70px}
+.hero-ar{position:absolute;left:-2vw;bottom:-8vw;font-size:34vw;line-height:1;color:rgba(233,207,134,.045);font-family:var(--ar);font-weight:700;pointer-events:none;white-space:nowrap}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3vw;align-items:center}
+.hero h1{font-size:clamp(54px,7.6vw,118px);margin:26px 0 28px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:block;transform:translateY(110%)}
+.hero p.lead{font-size:19px;max-width:540px;color:rgba(244,237,220,.82)}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.facts{display:flex;gap:34px;margin-top:52px;padding-top:26px;border-top:1px solid rgba(233,207,134,.18);flex-wrap:wrap}
+.facts div{font-size:13px;color:rgba(244,237,220,.65)}
+.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;color:var(--cream);line-height:1.2}
+.facts b .star{color:var(--gold2)}
+.arch-wrap{position:relative;justify-self:center;width:100%}
+#cart3d{position:relative;width:calc(100% + 14vw);margin:0 -7vw;pointer-events:none;height:min(680px,calc(100svh - 150px));opacity:0;transition:opacity 1s .2s}
+#cart3d.ready{opacity:1}
+#cart3d canvas{width:100%!important;height:100%!important;display:block}
+#cart3d::before{content:"";position:absolute;left:10%;right:10%;top:15%;bottom:10%;background:radial-gradient(circle,rgba(233,207,134,.18),transparent 65%);pointer-events:none}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(244,237,220,.5)}
+
+/* fascia ticker — echoes their black + gold shop sign */
+.fascia{background:#0A0A0A;border-top:3px solid var(--gold3);border-bottom:3px solid var(--gold3);overflow:hidden;padding:22px 0;position:relative}
+.fascia::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.05),transparent 40%,rgba(0,0,0,.4))}
+.track{display:flex;width:max-content;animation:tick 38s linear infinite}
+.track span{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.6vw,50px);letter-spacing:.06em;text-transform:uppercase;padding:0 30px;display:flex;align-items:center;gap:60px;white-space:nowrap;
+  background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 rgba(0,0,0,.6))}
+.track span .ar{font-weight:700;letter-spacing:0;text-transform:none}
+.track span::after{content:"✦";font-size:.5em;color:var(--gold);-webkit-text-fill-color:var(--gold)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* intro */
+.intro{position:relative;background:var(--cream);color:#16231B;padding:150px 0 130px;overflow:hidden}
+.intro .eyebrow{color:var(--gold3)}.intro .eyebrow::before{background:var(--gold3)}
+.intro h2{margin:22px 0 46px;max-width:12ch;color:var(--green)}
+.intro h2 em{color:var(--gold3)}
+.reveal-p{font-family:var(--serif);font-size:clamp(26px,3.1vw,44px);line-height:1.25;max-width:24ch;font-weight:300}
+.reveal-p .w{opacity:.16;transition:opacity .3s}
+.intro-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:6vw;align-items:end}
+.origins{display:flex;flex-wrap:wrap;gap:10px}
+.origins span{padding:10px 16px;border:1px solid rgba(14,59,36,.22);border-radius:999px;font-size:14px;background:rgba(255,255,255,.4)}
+.origins span b{font-weight:600;color:var(--green)}
+.intro .pattern{opacity:.09;filter:invert(1) sepia(1) saturate(3) hue-rotate(60deg)}
+
+/* aisles horizontal */
+.aisles{position:relative;background:var(--deep);overflow:hidden}
+.aisles-head{display:flex;justify-content:space-between;align-items:end;gap:40px;padding:110px 0 36px}
+.aisles-head p{max-width:380px;color:rgba(244,237,220,.7)}
+.hscroll{display:flex;gap:26px;padding:0 5vw 100px;width:max-content}
+.card{position:relative;width:min(340px,72vw,calc((100vh - 330px)*9/14));flex:none}
+.card .media{position:relative;aspect-ratio:9/14;border-radius:200px 200px 18px 18px;overflow:hidden;background:#112 center/cover no-repeat;border:1px solid rgba(233,207,134,.25)}
+.card video{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.2s}
+.card:hover video{transform:scale(1.1)}
+.card .media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(6,17,10,.55))}
+.card .num{position:absolute;top:24px;left:0;right:0;text-align:center;z-index:2;font-size:12px;letter-spacing:.3em;color:var(--gold2)}
+.card h3{font-size:clamp(22px,2.2vw,30px);margin:18px 0 4px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.card h3 .ar{font-size:17px;color:var(--gold2);font-weight:500}
+.card p{font-size:15px;color:rgba(244,237,220,.68)}
+.progress{position:absolute;left:5vw;right:5vw;bottom:60px;height:1px;background:rgba(244,237,220,.15)}
+.progress i{position:absolute;inset:0;background:var(--gold2);transform-origin:left;transform:scaleX(0)}
+
+/* butcher */
+.butcher{position:relative;background:var(--green);padding:140px 0;overflow:hidden}
+.butcher-grid{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}
+.lamb{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:720/767;clip-path:inset(12% 12% 12% 12% round 22px)}
+.lamb video{width:100%;height:100%;object-fit:cover}
+.lamb-tag{position:absolute;left:22px;bottom:22px;background:rgba(8,25,15,.75);backdrop-filter:blur(8px);padding:10px 16px;border-radius:999px;font-size:13px;border:1px solid rgba(233,207,134,.3)}
+.butcher h2{margin:22px 0 26px}
+.butcher p{color:rgba(244,237,220,.78);max-width:460px}
+.cuts{margin:38px 0;border-top:1px solid rgba(233,207,134,.2)}
+.cuts div{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid rgba(233,207,134,.2);font-family:var(--serif);font-size:28px}
+.cuts div .ar{font-size:18px;color:var(--gold2)}
+.halal-seal{position:absolute;right:5vw;top:90px;width:130px;height:130px;animation:spin 30s linear infinite;opacity:.9}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* coffee video */
+.coffee{position:relative;background:#0B0806}
+.coffee-pin{position:relative;min-height:100vh;padding:90px 5vw;overflow:hidden;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:5vw;padding:0 5vw}
+.coffee-pin::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(201,164,76,.22),transparent 60%)}
+.coffee video{position:relative;height:min(84vh,820px);object-fit:cover;background:#1a120b;aspect-ratio:9/16;border-radius:999px 999px 26px 26px;border:1px solid rgba(233,207,134,.35);box-shadow:0 40px 120px rgba(0,0,0,.6)}
+.coffee-l h2{font-size:clamp(40px,5vw,76px);margin-top:20px}
+.coffee-l p{margin-top:24px;color:rgba(244,237,220,.7);max-width:340px}
+.steps{position:relative;display:grid;gap:18px}
+.step{display:flex;gap:16px;align-items:baseline;opacity:.25;transition:opacity .4s,transform .4s;transform:translateX(10px)}
+.step.on{opacity:1;transform:none}
+.step b{font-family:var(--serif);font-style:italic;font-weight:300;color:var(--gold2);font-size:20px;width:34px}
+.step span{font-family:var(--serif);font-size:clamp(22px,2.2vw,32px);line-height:1.15}
+.step small{display:block;font-family:var(--sans);font-size:14px;color:rgba(244,237,220,.6);margin-top:4px}
+
+/* new stock */
+.stock{position:relative;background:var(--cream);color:#16231B;padding:140px 0}
+.stock .eyebrow{color:var(--gold3)}.stock .eyebrow::before{background:var(--gold3)}
+.stock-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:6vw;align-items:center}
+.stock h2{color:var(--green);margin:22px 0 24px}.stock h2 em{color:var(--gold3)}
+.stock p{color:#3B4A40;max-width:420px}
+.stock .btn-line{color:var(--green);border-color:rgba(14,59,36,.35);margin-top:30px}
+.stock .btn-line:hover{background:rgba(14,59,36,.06)}
+.drops{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;aspect-ratio:2/1;gap:12px}
+.drops .tile{position:relative;border-radius:14px;overflow:hidden;min-height:0}
+.drops .tile img,.drops .tile video{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.drops .tile:hover img{transform:scale(1.08)}
+.drops .big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.drops .big span{position:absolute;left:14px;bottom:14px;background:var(--green);color:var(--cream);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+
+/* numbers */
+.nums{background:var(--deep);border-top:1px solid rgba(233,207,134,.14);border-bottom:1px solid rgba(233,207,134,.14)}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.nums div.n{padding:56px 24px;border-right:1px solid rgba(233,207,134,.14);text-align:center}
+.nums div.n:last-child{border:0}
+.nums b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(40px,4.4vw,64px);line-height:1}
+.nums span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(244,237,220,.6);display:block;margin-top:12px}
+
+/* visit */
+.visit{position:relative;background:var(--green);padding:140px 0 120px;overflow:hidden}
+.visit-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw}
+.shopfront{position:relative;border-radius:240px 240px 20px 20px;overflow:hidden;aspect-ratio:900/983;border:1px solid rgba(233,207,134,.35)}
+.shopfront img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+.shopfront span{position:absolute;left:18px;bottom:18px;background:rgba(8,25,15,.8);padding:9px 15px;border-radius:999px;font-size:13px}
+.visit h2{margin:22px 0 34px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:34px 40px}
+.info h4{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);font-weight:500;margin-bottom:10px}
+.info p,.info a{font-size:17px;color:rgba(244,237,220,.88)}
+.info a:hover{color:var(--gold2)}
+.hours{list-style:none;font-size:15px}
+.hours li{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed rgba(233,207,134,.18);color:rgba(244,237,220,.75)}
+.hours li.today{color:var(--gold2);font-weight:600}
+.visit .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
+.map{margin-top:70px;border-radius:20px;overflow:hidden;height:380px;border:1px solid rgba(233,207,134,.25)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) sepia(.35) hue-rotate(70deg) saturate(1.6) brightness(.78) contrast(1.05)}
+
+footer{background:var(--ink);padding:90px 0 40px;overflow:hidden;position:relative}
+.big-word{font-family:var(--serif);font-weight:600;font-size:19.5vw;line-height:.82;letter-spacing:-.03em;text-align:center;
+  background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+.foot-ar{text-align:center;font-family:var(--ar);font-size:44px;color:var(--gold);margin-top:10px}
+.foot-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:60px;padding-top:26px;border-top:1px solid rgba(233,207,134,.14);font-size:14px;color:rgba(244,237,220,.55)}
+.foot-row a:hover{color:var(--gold2)}
+.socials{display:flex;gap:22px}
+
+.mbar{display:none}
+.fade{opacity:0;transform:translateY(30px)}
+
+@media (max-width:980px){
+  .links,.status{display:none}
+  .hero-grid,.butcher-grid,.stock-grid,.visit-grid,.intro-grid{grid-template-columns:1fr}
+  .hero{padding-top:110px}
+  .arch-wrap{width:100%}
+  #cart3d{height:min(340px,48vh);margin-top:-10px;margin-bottom:-30px}
+  .hero h1{margin:18px 0 20px}
+  .facts{margin-top:36px}
+  .facts{gap:22px}
+  .coffee{height:auto}
+  .coffee-pin{position:relative;height:auto;grid-template-columns:1fr;padding:110px 6vw;gap:40px}
+  .coffee video{height:auto;width:min(340px,80vw);justify-self:center}
+  .step{opacity:1;transform:none}
+  .nums .wrap{grid-template-columns:1fr 1fr}
+  .nums div.n:nth-child(2){border-right:0}
+  .nums div.n{border-bottom:1px solid rgba(233,207,134,.14)}
+  .info{grid-template-columns:1fr}
+  .halal-seal{width:90px;height:90px;top:40px}
+  .aisles-head{flex-direction:column;align-items:flex-start}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}
+  .mbar a{flex:1;justify-content:center;padding:15px;border-radius:999px;font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center}
+  .mbar a:first-child{background:var(--goldgrad);color:#1A1405}
+  .mbar a:last-child{background:rgba(8,25,15,.92);border:1px solid rgba(233,207,134,.4);backdrop-filter:blur(10px)}
+  footer{padding-bottom:110px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><clipPath id="ogee" clipPathUnits="objectBoundingBox"><path d="M0,1 L0,.33 C0,.18 .286,.11 .5,0 C.714,.11 1,.18 1,.33 L1,1Z"/></clipPath></svg>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="brand"><img src="media/logo.jpg" alt="Almadina Halal Supermarket logo"><div><b>Almadina</b><small>Halal Supermarket</small></div></a>
+    <nav class="links"><a href="#aisles">The aisles</a><a href="#butcher">Butcher</a><a href="#coffee">Coffee</a><a href="#stock">New stock</a><a href="#visit">Visit</a></nav>
+    <div class="nav-r">
+      <div class="status" id="status"><i></i><span>Open today 8am–8pm</span></div>
+      <a class="btn btn-gold" href="tel:+353851766801">Call us</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="pattern"></div>
+  <div class="hero-ar" aria-hidden="true">المدينة</div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Halal supermarket &amp; butcher · Parnell Street, Limerick</div>
+      <h1><span class="ln"><span>Fresh, tasty</span></span><span class="ln"><span>&amp; <em class="gold">100% halal.</em></span></span></h1>
+      <p class="lead">Fruit and veg in every week, spring lamb on the hook, and the groceries you grew up with, from the Middle East, Africa, Asia, Brazil and beyond. All under one roof at 63 Parnell Street.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=Almadina+grocery+63+Parnell+St+Limerick+V94+ER25" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Get directions</a>
+        <a class="btn btn-line" href="#aisles">Walk the aisles</a>
+      </div>
+      <div class="facts">
+        <div><b>8am – 8pm</b>Open 7 days</div>
+        <div><b>4.4 <span class="star">★</span></b>32 Google reviews</div>
+        <div><b>Card &amp; tap</b>Contactless welcome</div>
+      </div>
+    </div>
+    <div class="arch-wrap">
+      <div id="cart3d" aria-label="3D shopping cart full of fresh produce"></div>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<div class="fascia" aria-label="Asian, African, Brazilian, Ukrainian, Middle Eastern groceries">
+  <div class="track">
+    <span>Asian</span><span>African</span><span>Brazilian</span><span>Ukrainian</span><span>Middle Eastern</span><span class="ar">سوبر ماركت المدينة</span>
+    <span>Asian</span><span>African</span><span>Brazilian</span><span>Ukrainian</span><span>Middle Eastern</span><span class="ar">سوبر ماركت المدينة</span>
+  </div>
+</div>
+
+<section class="intro">
+  <div class="pattern"></div>
+  <div class="wrap">
+    <div class="eyebrow">Welcome to Almadina</div>
+    <h2>One shop, <em>many kitchens.</em></h2>
+    <div class="intro-grid">
+      <p class="reveal-p" id="revealP">Whether you cook Syrian, Sudanese, Moroccan, Egyptian, Turkish or Brazilian, the ingredient you've been searching Limerick for is probably already on our shelves.</p>
+      <div>
+        <p style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#8E6E26;margin-bottom:16px">Recently on the shelves</p>
+        <div class="origins">
+          <span><b>Palestinian</b> Medjool dates</span><span><b>Moroccan</b> dates</span><span><b>Egyptian</b> baladi bread</span><span><b>Sudanese</b> groceries</span><span><b>Syrian</b> pickles &amp; olives</span><span><b>Turkish</b> coffee &amp; kebabs</span><span><b>Brazilian</b> Yoki &amp; Guaraná</span><span><b>Arabic</b> labneh &amp; cheese</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="aisles" id="aisles">
+  <div class="wrap aisles-head">
+    <div><div class="eyebrow">The aisles</div><h2 style="margin-top:20px">Take a <em class="gold">walk round.</em></h2></div>
+    <p>All filmed in the shop. Ten corners of Almadina, from the fruit boxes at the door to the perfume shelf.</p>
+  </div>
+  <div class="hscroll" id="hscroll">
+    <article class="card"><div class="media"><span class="num">01</span><video muted loop playsinline preload="none" poster="media/a-fruit.jpg" data-src="media/a-fruit.mp4"></video></div><h3>Fruit &amp; veg <span class="ar">خضار وفواكه</span></h3><p>Pomegranates, figs, herbs by the armful. New boxes in every week.</p></article>
+    <article class="card"><div class="media"><span class="num">02</span><video muted loop playsinline preload="none" poster="media/a-butcher.jpg" data-src="media/a-butcher.mp4"></video></div><h3>Halal butcher <span class="ar">ملحمة</span></h3><p>Whole spring lamb, beef and chicken. 100% halal.</p></article>
+    <article class="card"><div class="media"><span class="num">03</span><video muted loop playsinline preload="none" poster="media/a-bread.jpg" data-src="media/a-bread.mp4"></video></div><h3>Fresh bread <span class="ar">خبز</span></h3><p>Arabic flatbreads and Egyptian baladi bread, stacked high.</p></article>
+    <article class="card"><div class="media"><span class="num">04</span><video muted loop playsinline preload="none" poster="media/a-dates.jpg" data-src="media/a-dates.mp4"></video></div><h3>Dates <span class="ar">تمور</span></h3><p>Medjool from Palestine and Morocco, boxed and loose.</p></article>
+    <article class="card"><div class="media"><span class="num">05</span><video muted loop playsinline preload="none" poster="media/a-pantry.jpg" data-src="media/a-pantry.mp4"></video></div><h3>Nuts &amp; treats <span class="ar">مكسرات</span></h3><p>Pistachio sweets, roasted nuts and seeds, by the box.</p></article>
+    <article class="card"><div class="media"><span class="num">06</span><video muted loop playsinline preload="none" poster="media/a-sweets.jpg" data-src="media/a-sweets.mp4"></video></div><h3>Baklava <span class="ar">حلويات</span></h3><p>Trays of baklava and Arabic sweets for Eid, guests or just because.</p></article>
+    <article class="card"><div class="media"><span class="num">07</span><video muted loop playsinline preload="none" poster="media/a-pickles.jpg" data-src="media/a-pickles.mp4"></video></div><h3>Pickles &amp; pantry <span class="ar">مخللات</span></h3><p>Cucumbers, olives, vine leaves, tahini, rice and spices.</p></article>
+    <article class="card"><div class="media"><span class="num">08</span><video muted loop playsinline preload="none" poster="media/a-coffee.jpg" data-src="media/a-coffee.mp4"></video></div><h3>Coffee <span class="ar">قهوة</span></h3><p>Turkish and Arabic coffee, cardamom, and the pots to brew it.</p></article>
+    <article class="card"><div class="media"><span class="num">09</span><video muted loop playsinline preload="none" poster="media/a-home.jpg" data-src="media/a-home.mp4"></video></div><h3>Home &amp; hosting <span class="ar">ضيافة</span></h3><p>Gold serving trolleys, tea sets, thermoses and trays.</p></article>
+    <article class="card"><div class="media"><span class="num">10</span><video muted loop playsinline preload="none" poster="media/a-perfume.jpg" data-src="media/a-perfume.mp4"></video></div><h3>Perfume &amp; gifts <span class="ar">عطور</span></h3><p>Arabian perfumes and gift sets, ready to give.</p></article>
+  </div>
+  <div class="progress"><i id="prog"></i></div>
+</section>
+
+<section class="butcher" id="butcher">
+  <svg class="halal-seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="96" fill="none" stroke="#C9A44C" stroke-width="1"/><circle cx="100" cy="100" r="60" fill="none" stroke="#C9A44C" stroke-width="1"/><text fill="#E9CF86" font-family="DM Sans" font-size="15" letter-spacing="5"><textPath href="#c">100% HALAL · FRESH DAILY CUTS · 100% HALAL · </textPath></text><text x="100" y="112" text-anchor="middle" fill="#E9CF86" font-family="Reem Kufi" font-size="34">حلال</text></svg>
+  <div class="wrap butcher-grid">
+    <div class="lamb" id="lamb"><video class="lazyv" muted loop playsinline preload="none" poster="media/lamb.jpg" data-src="media/lamb.mp4"></video><span class="lamb-tag">Spring lamb in the cold room</span></div>
+    <div class="fade">
+      <div class="eyebrow">The butcher counter</div>
+      <h2>Halal meat, <em class="gold">done properly.</em></h2>
+      <p>Whole spring lamb hangs in our cold room, alongside halal beef and chicken. Tell us what you're cooking and ask at the counter for the cut you need.</p>
+      <div class="cuts"><div>Lamb <span class="ar">لحم غنم</span></div><div>Beef <span class="ar">لحم بقر</span></div><div>Chicken <span class="ar">دجاج</span></div></div>
+      <a class="btn btn-gold" href="tel:+353851766801">Cooking for a crowd? Call ahead</a>
+    </div>
+  </div>
+</section>
+
+<section class="coffee" id="coffee">
+  <div class="coffee-pin">
+    <div class="coffee-l">
+      <div class="eyebrow">Filmed in the shop</div>
+      <h2>Turkish <em class="gold">coffee.</em></h2>
+      <p>Coffee, cardamom and the pots to make it the way it's made back home. All on our shelves.</p>
+    </div>
+    <video id="coffeeVid" muted loop playsinline preload="none" poster="media/coffee.jpg" data-src="media/coffee.mp4"></video>
+    <div class="steps" id="steps">
+      <div class="step on"><b>i.</b><span>Water from the copper urn<small>Into a brass cezve</small></span></div>
+      <div class="step"><b>ii.</b><span>A fresh tin, opened<small>Finely ground Turkish coffee</small></span></div>
+      <div class="step"><b>iii.</b><span>Into the hot sand<small>Heated slowly, never boiled</small></span></div>
+      <div class="step"><b>iv.</b><span>Poured with the foam<small>Thick, dark and sweet if you like</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="stock" id="stock">
+  <div class="wrap stock-grid">
+    <div class="fade">
+      <div class="eyebrow">Just landed</div>
+      <h2>New stock, <em>every week.</em></h2>
+      <p>Pallets roll up to Parnell Street week after week, and we post what's just come in on TikTok: fresh boxes, new brands, seasonal fruit. Follow along so you never miss it.</p>
+      <a class="btn btn-line" href="https://www.tiktok.com/@almadina_supermarket2" target="_blank" rel="noopener">See what's new on TikTok →</a>
+    </div>
+    <div class="drops">
+      <div class="tile big"><video class="lazyv" muted loop playsinline preload="none" poster="media/delivery.jpg" data-src="media/delivery.mp4"></video><span>Delivery day</span></div>
+      <div class="tile"><img loading="lazy" src="media/new/aubergines.jpg" alt="Striped aubergines just in"></div>
+      <div class="tile"><img loading="lazy" src="media/new/mangoes.jpg" alt="Boxes of mangoes"></div>
+      <div class="tile"><img loading="lazy" src="media/new/cherries.jpg" alt="Fresh green grapes"></div>
+      <div class="tile"><img loading="lazy" src="media/new/watermelon.jpg" alt="Watermelon"></div>
+    </div>
+  </div>
+</section>
+
+<section class="nums">
+  <div class="wrap">
+    <div class="n"><b class="gold">7</b><span>Days a week</span></div>
+    <div class="n"><b class="gold">12</b><span>Hours a day</span></div>
+    <div class="n"><b class="gold">4.4★</b><span>On Google</span></div>
+    <div class="n"><b class="gold">100%</b><span>Halal</span></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="pattern"></div>
+  <div class="wrap visit-grid">
+    <div class="shopfront fade"><img src="media/shopfront.jpg" alt="Almadina Supermarket shop sign on Parnell Street, Limerick" loading="lazy"><span>Look for the gold sign</span></div>
+    <div>
+      <div class="eyebrow">Come and see us</div>
+      <h2>63 Parnell Street, <em class="gold">Limerick.</em></h2>
+      <div class="info">
+        <div><h4>Address</h4><p>Almadina Supermarket<br>63 Parnell Street<br>Limerick, V94 ER25</p></div>
+        <div><h4>Opening hours</h4><ul class="hours" id="hours"></ul></div>
+        <div><h4>Get in touch</h4><p><a href="tel:+353851766801">085 176 6801</a><br><a href="mailto:almadina.halalshop@gmail.com">almadina.halalshop@gmail.com</a></p></div>
+        <div><h4>Good to know</h4><p>Wheelchair-accessible entrance<br>Card, Apple Pay &amp; Google Pay</p></div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&destination=Almadina+grocery+63+Parnell+St+Limerick+V94+ER25" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-line" href="tel:+353851766801">Call 085 176 6801</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap map"><iframe loading="lazy" title="Map to Almadina Supermarket" src="https://www.google.com/maps?q=Almadina+grocery,+63+Parnell+St,+Limerick+V94+ER25&output=embed"></iframe></div>
+</section>
+
+<footer>
+  <div class="big-word">ALMADINA</div>
+  <div class="foot-ar">سوبر ماركت المدينة</div>
+  <div class="wrap foot-row">
+    <span>© Almadina Supermarket · 63 Parnell Street, Limerick V94 ER25</span>
+    <div class="socials"><a href="https://www.tiktok.com/@almadina_supermarket2" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/profile.php?id=61570829434390" target="_blank" rel="noopener">Facebook</a><a href="tel:+353851766801">085 176 6801</a></div>
+  </div>
+</footer>
+
+<div class="mbar"><a href="tel:+353851766801">Call</a><a href="https://www.google.com/maps/dir/?api=1&destination=Almadina+grocery+63+Parnell+St+Limerick+V94+ER25" target="_blank" rel="noopener">Directions</a></div>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+<script type="module" src="cart3d.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const lenis = new Lenis({lerp:.09});
+lenis.on('scroll', ScrollTrigger.update);
+gsap.ticker.add(t => lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:-60});}}));
+
+// header
+const hdr=document.getElementById('hdr');
+lenis.on('scroll',({scroll})=>hdr.classList.toggle('scrolled',scroll>40));
+
+// open now + hours (Irish time)
+(function(){
+  const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Dublin'}));
+  const h=now.getHours()+now.getMinutes()/60, open=h>=8&&h<20;
+  const st=document.getElementById('status');
+  st.classList.toggle('closed',!open);
+  st.querySelector('span').textContent=open?'Open now · until 8pm':(h<8?'Opens today at 8am':'Closed · opens 8am');
+  const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'], today=(now.getDay()+6)%7;
+  document.getElementById('hours').innerHTML=days.map((d,i)=>`<li class="${i===today?'today':''}"><span>${d}</span><span>8am – 8pm</span></li>`).join('');
+})();
+
+// hero intro
+gsap.to('.hero h1 .ln span',{y:0,duration:1.2,ease:'power4.out',stagger:.12,delay:.15});
+gsap.from('.hero .eyebrow, .hero .lead, .hero .ctas, .hero .facts',{opacity:0,y:24,duration:1,stagger:.1,delay:.45,ease:'power3.out'});
+gsap.to('.hero-ar',{xPercent:-12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.to('.arch-wrap',{yPercent:-12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+// intro word reveal
+(function(){
+  const p=document.getElementById('revealP');
+  p.innerHTML=p.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+  const ws=p.querySelectorAll('.w');
+  ScrollTrigger.create({trigger:p,start:'top 80%',end:'bottom 45%',scrub:true,onUpdate:s=>{const n=Math.round(s.progress*ws.length);ws.forEach((w,k)=>w.style.opacity=k<n?1:.16);}});
+  gsap.from('.origins span',{opacity:0,y:16,stagger:.05,duration:.6,scrollTrigger:{trigger:'.origins',start:'top 85%'}});
+})();
+
+// aisle videos: play when visible
+const cardVids=[...document.querySelectorAll('.card video')];
+cardVids.forEach(v=>v.parentElement.style.backgroundImage=`url(${v.getAttribute('poster')})`);
+function syncCards(){ const W=innerWidth,H=innerHeight; cardVids.forEach(v=>{const r=v.getBoundingClientRect(); const vis=r.right>-150&&r.left<W+150&&r.bottom>0&&r.top<H;
+  if(vis){ if(!v.getAttribute('src')) v.src=v.dataset.src; if(v.paused) v.play().catch(()=>{}); } else if(!v.paused) v.pause(); }); }
+lenis.on('scroll',syncCards); addEventListener('resize',syncCards); syncCards();
+
+const mm=gsap.matchMedia();
+mm.add('(min-width: 981px)',()=>{
+  // horizontal aisles
+  const hs=document.getElementById('hscroll');
+  const dist=()=>hs.scrollWidth-window.innerWidth;
+  gsap.to(hs,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#aisles',start:'top top',end:()=>'+='+dist(),pin:true,scrub:1,invalidateOnRefresh:true,
+    onUpdate:s=>{document.getElementById('prog').style.transform=`scaleX(${s.progress})`;syncCards();}}});
+  // lamb unmask
+  gsap.to('#lamb',{clipPath:'inset(0% 0% 0% 0% round 22px)',ease:'none',scrollTrigger:{trigger:'#butcher',start:'top 85%',end:'center center',scrub:true}});
+});
+mm.add('(max-width: 980px)',()=>{
+  document.getElementById('lamb').style.clipPath='none';
+  const hs=document.getElementById('hscroll'); hs.style.overflowX='auto'; hs.style.width='auto'; hs.style.scrollSnapType='x mandatory';
+  hs.querySelectorAll('.card').forEach(c=>c.style.scrollSnapAlign='center');
+});
+
+// lazy videos below the fold
+const lv=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target; if(e.isIntersecting){ if(!v.getAttribute('src')) v.src=v.dataset.src; v.play().catch(()=>{}); } else v.pause(); }),{rootMargin:'400px 0px'});
+document.querySelectorAll('video.lazyv').forEach(v=>lv.observe(v));
+
+// fades
+gsap.utils.toArray('.fade').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 82%'}}));
+gsap.from('.drops .tile',{opacity:0,y:30,scale:.96,stagger:.08,duration:.8,scrollTrigger:{trigger:'.drops',start:'top 80%'}});
+gsap.from('.nums .n',{opacity:0,y:20,stagger:.1,duration:.8,scrollTrigger:{trigger:'.nums',start:'top 85%'}});
+gsap.fromTo('.big-word',{yPercent:30,opacity:0},{yPercent:0,opacity:1,ease:'none',scrollTrigger:{trigger:'footer',start:'top bottom',end:'top 30%',scrub:true}});
+
+// coffee: real 30fps video, steps follow its timeline
+(function(){
+  const v=document.getElementById('coffeeVid'), steps=[...document.querySelectorAll('.step')], marks=[0,4.75,9.25,18.75];
+  const load=()=>{ if(!v.getAttribute('src')){ v.preload='auto'; v.src=v.dataset.src; v.load(); } };
+  // start downloading quietly once the page itself has finished loading, so it's ready before anyone scrolls there
+  addEventListener('load',()=>setTimeout(load,1200));
+  new IntersectionObserver(([e])=>{ if(e.isIntersecting){ load(); v.play().catch(()=>{}); } else v.pause(); },{rootMargin:'600px 0px'}).observe(v);
+  let cur=-1;
+  (function tick(){ const t=v.currentTime; let i=0; marks.forEach((m,k)=>{ if(t>=m) i=k; });
+    if(i!==cur){ cur=i; steps.forEach((el,k)=>el.classList.toggle('on',k===i)); }
+    requestAnimationFrame(tick); })();
+})();
+</script>
+</body>
+</html>
